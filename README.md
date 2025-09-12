@@ -41,7 +41,7 @@ It helps creators move faster, write cleaner prompts, and explore new musical id
 
 ---
 
-## 🚀 Why use it?
+## 🤔 Why use it?
 Because **time matters** when you’re in a creative flow.  
 Instead of wrestling with prompts, counters, and manual presets, Suno Vibes gives you **ready-to-use tools** to stay in the zone and focus on the music.
 
